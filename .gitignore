@@ -1,0 +1,8 @@
+multiline-ultra-report/
+__pycache__/
+*.pyc
+.venv/
+.venv16/
+.runtime/
+.DS_Store
+*.zip
