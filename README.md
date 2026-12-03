@@ -1,4 +1,4 @@
-# Google_AI_Ultra
+# google-one-multiline
 
 基于 **Google Play Billing 9.1.0** 多行订阅（Multi-line Subscription）与 Item 级替换 API 的三阶段辅助工具（跨平台支持 macOS / Linux / Windows）。
 
